@@ -33,4 +33,4 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ## Author
 
-Developed by [전채영](https://github.com/dudcowjs7211)
+Developed by [전채영](https://github.com/Jeonchaeyoung-creator)
