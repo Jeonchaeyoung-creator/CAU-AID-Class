@@ -1,4 +1,3 @@
-
 # KNN Iris Classifier
 
 This project demonstrates a K-Nearest Neighbors (KNN) classifier for the Iris dataset. The application allows users to:
@@ -21,40 +20,4 @@ Ensure you have the following installed:
 ## Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/CAU-AID-Class.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd CAU-AID-Class
-   ```
-3. Install required libraries:
-   ```bash
-   pip install pandas scikit-learn
-   ```
-4. Ensure the `iris.csv` dataset is available in the project directory.
-
-
-## Usage
-1. Run the script:
-   ```bash
-   python knn_iris_classifier.py
-   ```
-2. Enter the number of neighbors (`k`) when prompted.
-3. View the model's accuracy and balanced accuracy in the console.
-4. Input `sepal.length` and `petal.length` in the format `value1,value2` to predict the iris species.
-
-## Example
-### Console Interaction:
-```
-Enter the number of neighbors (k) for KNN: 3
-Model Accuracy: 0.96
-Balanced Accuracy: 0.95
-Enter the sepal.length and petal.length for the iris in the format 'sepal_length,petal_length': 5.1,1.8
-Predicted Label: Virginica
-```
-
-
-## License
-This project is licensed under the [MIT License](LICENSE).
-
----
+   git clone [https://github.com/dudcowjs7211@cau.ac.kr/CAU-AID-Class.git](https://github.com/dudcowjs7211@cau.ac.kr/CAU-AID-Class.git)
